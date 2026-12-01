@@ -1,0 +1,510 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sangita Tent House</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fffaf5;
+    color: #333;
+}
+
+header {
+    background: #42151f;
+    color: white;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 55px;
+    height: 55px;
+    border: 3px solid #e9bd68;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e9bd68;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo h2 {
+    color: #e9bd68;
+}
+
+.logo p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #e9bd68;
+}
+
+.hero {
+    min-height: 600px;
+    background:
+    linear-gradient(#0008, #0009),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #f4d28b;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d7a94d;
+    color: #321414;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #fff;
+}
+
+section {
+    padding: 65px 7%;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title h2 {
+    font-size: 35px;
+    color: #42151f;
+    margin-bottom: 12px;
+}
+
+.about {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.services {
+    background: #f5eee5;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #0001;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #42151f;
+    padding: 18px;
+}
+
+.card p {
+    padding: 0 18px 22px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.booking {
+    background: #42151f;
+    color: white;
+}
+
+.booking .title h2 {
+    color: #f4d28b;
+}
+
+.form {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    color: #333;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.form input,
+.form select,
+.form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.form textarea {
+    height: 100px;
+}
+
+.form button {
+    width: 100%;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.contact {
+    text-align: center;
+    line-height: 2;
+}
+
+.contact h2 {
+    color: #42151f;
+    margin-bottom: 20px;
+}
+
+.contact a {
+    color: #8b1538;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background: #42151f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+footer span {
+    color: #e9bd68;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .form {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-icon">ST</div>
+        <div>
+            <h2>SANGITA TENT HOUSE</h2>
+            <p>Event Management & Decoration</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Sangita Tent House</h1>
+        <p>
+            Making Your Special Moments Beautiful!<br>
+            Wedding, Birthday, Parties & All Events<br>
+            Sundarharaincha-3, Gachhiya, Morang
+        </p>
+        <a href="#booking" class="btn">Book Your Event</a>
+    </div>
+</section>
+
+<section id="about">
+    <div class="title">
+        <h2>About Us</h2>
+        <p>Your trusted partner for unforgettable celebrations</p>
+    </div>
+
+    <div class="about">
+        <p>
+            Welcome to <b>Sangita Tent House</b>!
+            We are a tent house and event decoration service
+            located at Sundarharaincha-3, Gachhiya, Morang.
+            We make your special occasions beautiful and memorable
+            through attractive decorations, quality arrangements
+            and friendly service.
+            From weddings to birthday parties, engagements,
+            bratabandha and other programs, we help you celebrate
+            every moment with happiness.
+        </p>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <div class="title">
+        <h2>Our Services</h2>
+        <p>We make every occasion special</p>
+    </div>
+
+    <div class="service-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80">
+            <h3>Wedding Ceremony</h3>
+            <p>Beautiful wedding stages, tents, lighting and elegant decorations.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80">
+            <h3>Birthday Parties</h3>
+            <p>Colorful birthday themes, balloon decorations and party arrangements.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80">
+            <h3>Engagement & Parties</h3>
+            <p>Stylish decorations for engagement ceremonies and special parties.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80">
+            <h3>Tent & Furniture</h3>
+            <p>Tents, chairs, tables and seating arrangements for your guests.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=800&q=80">
+            <h3>Lighting & Decoration</h3>
+            <p>Beautiful lighting, stage decoration and event setup.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80">
+            <h3>Other Programs</h3>
+            <p>Bratabandha, Puran, family functions and cultural programs.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="gallery">
+    <div class="title">
+        <h2>Our Gallery</h2>
+        <p>Beautiful moments and event inspiration</p>
+    </div>
+
+    <div class="gallery-container">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80">
+    </div>
+</section>
+
+<section class="booking" id="booking">
+    <div class="title">
+        <h2>Book Your Event</h2>
+        <p>Fill in the details and send your booking request</p>
+    </div>
+
+    <form class="form" id="bookingForm">
+
+        <label>Your Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+        <label>Event Type</label>
+        <select id="event" required>
+            <option value="">Choose your event</option>
+            <option>Wedding Ceremony</option>
+            <option>Birthday Party</option>
+            <option>Engagement</option>
+            <option>Bratabandha</option>
+            <option>Puran</option>
+            <option>Other Program</option>
+        </select>
+
+        <label>Event Date</label>
+        <input type="date" id="date" required>
+
+        <label>Event Location</label>
+        <input type="text" id="location" placeholder="Enter event location" required>
+
+        <label>Additional Details</label>
+        <textarea id="details" placeholder="Tell us about your decoration and arrangements"></textarea>
+
+        <button type="submit" class="btn">
+            Send Booking Request on WhatsApp
+        </button>
+
+    </form>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <p><b>Sangita Tent House</b></p>
+
+    <p>
+        Location:
+        Sundarharaincha-3, Gachhiya, Morang, Nepal
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:9805345322">9805345322</a>
+    </p>
+
+    <p>
+        Phone:
+        <a href="tel:9819309324">9819309324</a>
+    </p>
+
+    <br>
+
+    <a href="https://wa.me/9779805345322" class="btn">
+        Contact on WhatsApp
+    </a>
+</section>
+
+<footer>
+    <h3><span>SANGITA TENT HOUSE</span></h3>
+    <p>Sundarharaincha-3, Gachhiya, Morang, Nepal</p>
+    <p>Making Your Special Moments Beautiful!</p>
+    <p>© 2026 Sangita Tent House. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const event = document.getElementById("event").value;
+    const date = document.getElementById("date").value;
+    const location = document.getElementById("location").value;
+    const details = document.getElementById("details").value;
+
+    const message =
+        "Hello Sangita Tent House! I want to book an event.%0A%0A" +
+        "Name: " + encodeURIComponent(name) + "%0A" +
+        "Phone: " + encodeURIComponent(phone) + "%0A" +
+        "Event: " + encodeURIComponent(event) + "%0A" +
+        "Date: " + encodeURIComponent(date) + "%0A" +
+        "Location: " + encodeURIComponent(location) + "%0A" +
+        "Details: " + encodeURIComponent(details);
+
+    const whatsappNumber = "9779805345322";
+
+    window.open(
+        "https://wa.me/" + whatsappNumber + "?text=" + message,
+        "_blank"
+    );
+});
+</script>
+
+</body>
+</html>
